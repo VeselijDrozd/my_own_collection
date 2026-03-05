@@ -100,4 +100,4 @@ GPL-2.0-or-later
 
 ## Авторы
 
-- your name <example@domain.com>
+- r.grivnyashkin
