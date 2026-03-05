@@ -1,0 +1,9 @@
+---
+# Defaults for my_own_module parameters
+# Path to the file on the remote host
+path: /tmp/ansible_my_own_module_demo.txt
+
+# Content to write to the file
+content: |
+  Hello from Ansible playbook!
+  This file was created by my_own_module.
